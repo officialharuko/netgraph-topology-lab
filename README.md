@@ -2,10 +2,13 @@
 
 An interactive **HTML5 Canvas** network topology designer, packet-flow visualizer, and **IPv4 CIDR subnet calculator** built with **TypeScript** and **Vite**.
 
-
-## Screenshot
+## Screenshot & UI Walkthrough
 
 ![NetGraph Topology Lab Screenshot](./docs/screenshot.png)
+
+- **Topology Presets & Simulation Bar**: Load pre-built `ESP-NOW Mesh` or `Campus VLAN` topologies, click **Simulate Packet Flow** to animate cyan data packets across all edges, or export the graph as JSON.
+- **Interactive Canvas**: Add `Router`, `Switch`, `ESP32 / IoT`, and `Server` nodes, drag them freely, toggle **Link Mode** to wire nodes together, and click any node to edit its hostname and IPv4 address.
+- **IPv4 CIDR Subnet Calculator (Right Sidebar)**: Enter any CIDR block (such as `192.168.4.0/24`) to compute network ID, subnet mask, usable host range, broadcast address, and host capacity in real time.
 
 ## Tech Stack
 
@@ -15,30 +18,6 @@ An interactive **HTML5 Canvas** network topology designer, packet-flow visualize
 | Graphics | HTML5 `<canvas>` 2D Rendering API + `requestAnimationFrame` |
 | UI & Styling | Semantic HTML5 + CSS3 Grid |
 | Build Tool | Vite 6 |
-
-## Features
-
-- **Interactive Topology Canvas**: Add `Router`, `Switch`, `ESP32 / IoT`, and `Server` nodes and drag them freely
-- **Link Builder Mode**: Connect any two nodes with bidirectional edges
-- **Packet Flow Simulation**: Animate live packets traversing every link in the graph
-- **Built-in IPv4 CIDR Calculator**: Computes network address, subnet mask, usable host range, broadcast, and host count
-- **Topology Presets & JSON Export**: Includes `ESP-NOW Mesh` and `Campus VLAN` templates
-
-## Project Structure
-
-```text
-netgraph-topology-lab/
-├── docs/
-│   └── ARCHITECTURE.md
-├── src/
-│   ├── main.ts
-│   ├── style.css
-│   └── subnet.ts
-├── index.html
-├── package.json
-├── tsconfig.json
-└── README.md
-```
 
 ## Getting Started
 
