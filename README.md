@@ -1,6 +1,11 @@
-# NetGraph Topology Lab
+﻿# NetGraph Topology Lab
 
 An interactive **HTML5 Canvas** network topology designer, packet-flow visualizer, and **IPv4 CIDR subnet calculator** built with **TypeScript** and **Vite**.
+
+
+## Screenshot
+
+![NetGraph Topology Lab Screenshot](./docs/screenshot.png)
 
 ## Tech Stack
 
