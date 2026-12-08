@@ -1,0 +1,16 @@
+{
+  "name": "netgraph-topology-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive HTML5 Canvas network topology designer, packet simulator, and IPv4 CIDR subnet calculator built with TypeScript and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

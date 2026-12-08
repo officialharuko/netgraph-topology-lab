@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetGraph Topology Lab</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>NetGraph Topology Lab</h1>
+        <p class="muted">Interactive Network Graph, Packet Flow &amp; IPv4 Subnet Simulator</p>
+      </div>
+      <div class="controls">
+        <select id="presetSelect" aria-label="Load preset topology">
+          <option value="espnow">Preset: ESP-NOW Mesh</option>
+          <option value="campus">Preset: Campus VLAN</option>
+        </select>
+        <button id="pingBtn" class="btn primary" type="button">Simulate Packet Flow</button>
+        <button id="exportBtn" class="btn" type="button">Export JSON</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="canvas-panel">
+        <div class="node-toolbar">
+          <button class="btn" data-add="router" type="button">+ Router</button>
+          <button class="btn" data-add="switch" type="button">+ Switch</button>
+          <button class="btn" data-add="iot" type="button">+ ESP32 / IoT</button>
+          <button class="btn" data-add="server" type="button">+ Server</button>
+          <button id="linkModeBtn" class="btn" type="button">Link Mode: Off</button>
+          <span class="hint">Drag nodes to move. Enable Link Mode and click two nodes to connect.</span>
+        </div>
+        <canvas id="topologyCanvas" width="900" height="540"></canvas>
+      </section>
+
+      <aside class="sidebar">
+        <section class="card">
+          <h2>IPv4 CIDR Calculator</h2>
+          <label class="field">
+            <span>Network / CIDR</span>
+            <input id="cidrInput" type="text" value="192.168.4.0/24" placeholder="e.g. 10.20.0.0/22" />
+          </label>
+          <dl class="subnet-grid" id="subnetResults"></dl>
+        </section>
+
+        <section class="card">
+          <h2>Selected Node</h2>
+          <div id="nodeInspector" class="muted">Click any node on the canvas to inspect or rename it.</div>
+        </section>
+      </aside>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
